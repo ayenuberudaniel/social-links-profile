@@ -7,7 +7,7 @@ My solution to a Frontend Mentor challenge.
 ## Links
 
 - Solution: https://github.com/ayenuberudaniel/social-links-profile
-- Live site: paste-your-vercel-link
+- Live site https://ayenuberu-social-links.vercel.app
 
 ## Built with
 
